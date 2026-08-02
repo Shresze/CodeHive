@@ -2,7 +2,7 @@
 
 ![CodeHiveNG Banner](https://github.com/Shresze/CodeHive/blob/ce441ff874207ac64fd39debe8aaea90d5258c46/Banner.png?raw=true)
 
-🚀 **CodeHiveNG** is a real-time collaborative coding platform designed to help developers write, execute, and manage code together seamlessly. With support for multiple programming languages, live code synchronization, and a modern IDE, CodeHiveNG empowers teams to build and innovate efficiently.
+🚀 **CodeHiveNG** is a real-time collaborative coding platform designed to help developers write, execute, and manage code together seamlessly. With support for multiple programming languages, li[...]
 
 ## 🌟 Features
 
@@ -198,6 +198,6 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 ## 📞 Contact
 For any inquiries or feedback, reach out via:
 - 📧 Email: shreshta0611@gmail.com
-- 💼 LinkedIn: [Shreshta](https://www.linkedin.com/in/shreshta-94833a2a6/)
+- 💼 LinkedIn: [Shreshta](https://www.linkedin.com/in/shreshta611)
 
 Stay Innovated, Keep Coding, Think BIG! 🚀
