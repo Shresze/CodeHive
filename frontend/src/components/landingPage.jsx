@@ -31,7 +31,6 @@ import axios from 'axios';
 import { logout } from '../services/auth.js';
 import GitHubIcon from '@mui/icons-material/GitHub';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
-import TwitterIcon from '@mui/icons-material/Twitter';
 import EmailIcon from '@mui/icons-material/Email';
 import BrandHeader from './styles/brandheader.jsx';
 
@@ -174,7 +173,7 @@ const LandingPage = () => {
       <a href="https://github.com/Shresze" target="_blank" rel="noopener noreferrer" className="social-link">
         <GitHubIcon /> GitHub
       </a>
-      <a href="https://www.linkedin.com/in/shreshta-94833a2a6/" target="_blank" rel="noopener noreferrer" className="social-link">
+      <a href="https://www.linkedin.com/in/shreshta611" target="_blank" rel="noopener noreferrer" className="social-link">
         <LinkedInIcon /> LinkedIn
       </a>
       <a href="mailto:shreshta0611@gmail.com" className="social-link">
@@ -382,7 +381,7 @@ const LandingPage = () => {
             boxShadow: '0 0 10px rgba(0, 255, 149, 0.3)',
           }}>
             <Typography paragraph>
-              CodeHiveNG is a real-time collaborative coding platform that enables developers to work together seamlessly. Built with React, Node.js, and MongoDB, it supports live code synchronization, multi-language coding, and code execution. With an integrated chat system, version tracking, and secure room access, CodeHiveNG enhances productivity in an intuitive and responsive environment.
+              CodeHiveNG is a real-time collaborative coding platform that enables developers to work together seamlessly. Built with React, Node.js, and MongoDB, it supports live code synchroniz[...]
             </Typography>
             <Typography paragraph>
               Key Features:
@@ -397,7 +396,7 @@ const LandingPage = () => {
               </ul>
             </Typography>
             <Typography paragraph>
-              I am Shreshta, a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning (Hons. IBM). My expertise lies in Full-stack Web Development, with proficiency in MongoDB, Express, React, Node.js, and C++ for Data Structures and Algorithms (DSA).
+              I am Shreshta, a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning (Hons. IBM). My expertise lies in Full-stack Web Development, with[...]
             </Typography>
           </div>
         </DialogContent>
